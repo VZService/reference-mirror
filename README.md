@@ -33,6 +33,7 @@ Quick Reference
 [C 语言](./docs/c.md)<!--rehype:style=background:rgb(92 107 192);-->
 [C#](./docs/cs.md)<!--rehype:style=background:rgb(6 147 13);&class=contributing-->
 [C++](./docs/cpp.md)<!--rehype:style=background:rgb(6 147 13);&class=contributing-->
+[Common Lisp](./docs/common-lisp.md)<!--rehype:style=background:rgb(63 121 87);-->
 [Dart](./docs/dart.md)<!--rehype:style=background:rgb(64 196 255);-->
 [Elixir](./docs/elixir.md)<!--rehype:style=background:rgb(124 26 156);&class=contributing tag&data-lang=Elixir-->
 [Erlang](./docs/erlang.md)<!--rehype:style=background:rgb(206 55 97);&class=contributing-->
@@ -60,6 +61,7 @@ Quick Reference
 [Swift](./docs/swift.md)<!--rehype:style=background:rgb(240 81 57);-->
 [SwiftUI](./docs/swiftui.md)<!--rehype:style=background:rgb(10 127 247);&class=tag&data-lang=swift-->
 [Spring Boot](./docs/springboot.md)<!--rehype:style=background:rgb(0 149 0);&class=tag&data-lang=Java-->
+[Verilog](./docs/verilog.md)<!--rehype:style=background:rgb(26 52 143);-->
 [Minio](./docs/minio.md)<!--rehype:style=background:rgb(3 3 128);-->
 <!--rehype:class=home-card-->
 
@@ -183,6 +185,7 @@ Quick Reference
 [Screen](./docs/screen.md)<!--rehype:style=background:rgb(99 99 99);-->
 [Sysdig](./docs/sysdig.md)<!--rehype:style=background:rgb(1 171 199);-->
 [Tmux](./docs/tmux.md)<!--rehype:style=background:rgb(99 99 99);-->
+[Taskfile](./docs/taskfile.md)<!--rehype:style=background:rgb(41 190 176);-->
 [Taskset](./docs/taskset.md)<!--rehype:style=background:rgb(99 99 99);-->
 [tar](./docs/tar.md)<!--rehype:style=background:rgb(215 89 62);&class=tag&data-lang=解压缩-->
 [7zip](./docs/7zip.md)<!--rehype:style=background:rgb(99 99 99);&class=tag&data-lang=解压缩-->
@@ -209,6 +212,7 @@ Quick Reference
 [CocoaPods](./docs/cocoapods.md)<!--rehype:style=background:rgb(251 0 6);&class=tag&data-lang=C/C++-->
 [Cargo](./docs/cargo.md)<!--rehype:style=background:rgb(71 71 71);&class=tag&data-lang=Rust-->
 [Homebrew](./docs/homebrew.md)<!--rehype:style=background:rgb(252 185 87);&class=tag&data-lang=macOS-->
+[Maven](./docs/maven.md)<!--rehype:style=background:rgb(199 26 54);&class=tag&data-lang=Java-->
 [Pacman](./docs/pacman.md)<!--rehype:style=background:rgb(24 147 209);&class=tag contributing&data-lang=Linux-->
 [YUM](./docs/yum.md)<!--rehype:style=background:rgb(86 86 123);-->
 [SDKMAN](./docs/sdkman.md)<!--rehype:style=background:rgb(0 118 198);-->
