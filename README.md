@@ -53,6 +53,7 @@ Quick Reference
 [Leaf](./docs/leaf.md)<!--rehype:style=background:rgb(106 105 254);&class=contributing tag&data-lang=Swift-->
 [Lua](./docs/lua.md)<!--rehype:style=background:rgb(3 3 128);-->
 [Markdown](./docs/markdown.md)<!--rehype:style=background:rgb(103 61 156);-->
+[Excel](./docs/excel.md)<!--rehype:style=background:rgb(29 111 66);-->
 [MATLAB](./docs/matlab.md)<!--rehype:style=background:rgb(0 118 168);&class=contributing-->
 [Nix](./docs/nix.md)<!--rehype:style=background:rgb(9 90 125);&class=contributing-->
 [PHP](./docs/php.md)<!--rehype:style=background:rgb(79 91 147);-->
@@ -148,6 +149,7 @@ Quick Reference
 [FastAPI](./docs/fastapi.md)<!--rehype:style=background:rgb(210 168 255);&class=contributing tag&data-lang=Python-->
 [Pytorch](./docs/pytorch.md)<!--rehype:style=background:rgb(238 76 44);&class=contributing tag&data-lang=Python&data-info=👆看看还缺点儿什么？-->
 [Jupyter](./docs/jupyter.md)<!--rehype:style=background:rgb(0 72 153);&class=tag&data-lang=Python-->
+[pandas](./docs/pandas.md)<!--rehype:style=background:rgb(21 4 88);&class=tag&data-lang=Python-->
 [Conda](./docs/conda.md)<!--rehype:style=background:rgb(68 168 51);&class=tag&data-lang=Python-->
 [pip](./docs/pip.md)<!--rehype:style=background:rgb(24 147 209);&class=tag contributing&data-lang=Python-->
 [uv](./docs/uv.md)<!--rehype:style=background:rgb(26 35 126);&class=tag contributing&data-lang=Python-->
